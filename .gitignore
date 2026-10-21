@@ -1,0 +1,13 @@
+# Datasets (downloaded automatically on the first run)
+data/
+
+# Model weights (too large for git; published as release assets)
+*.pth
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor settings (machine-specific paths)
+.vscode/
