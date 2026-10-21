@@ -60,7 +60,7 @@ Run all commands from the repository root. Datasets download automatically on th
 
 ## Checkpoints
 
-The weights are not stored in git. Download them from the [Releases page](RELEASE_LINK_TBD) and put each file into the `checkpoints/` folder of its project.
+The weights are not stored in git. Download them from the [v1.0 release](https://github.com/jiachenghe847-commits/dl-intro/releases/tag/v1.0) and put each file into the `checkpoints/` folder of its project.
 
 | File | Model | Folder |
 | --- | --- | --- |
