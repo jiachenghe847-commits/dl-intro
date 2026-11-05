@@ -1,0 +1,12 @@
+Identification on CIFAR-10 test set, features from best_224.pth
+Gallery: 10 identities (classes); each setting averaged over 10 random splits (seeds 0-9)
+Classifier test accuracy (for comparison): 94.56%
+
+enroll  1/class, 9990 probes: rank-1 85.82% ± 6.51%, rank-5 99.35% ± 0.75%
+  CMC (k=1..10): 85.82%, 95.17%, 97.66%, 98.72%, 99.35%, 99.68%, 99.85%, 99.94%, 99.98%, 100.00%
+enroll  5/class, 9950 probes: rank-1 93.55% ± 0.18%, rank-5 99.89% ± 0.04%
+  CMC (k=1..10): 93.55%, 98.16%, 99.31%, 99.72%, 99.89%, 99.95%, 99.98%, 99.99%, 100.00%, 100.00%
+enroll 10/class, 9900 probes: rank-1 94.07% ± 0.22%, rank-5 99.93% ± 0.02%
+  CMC (k=1..10): 94.07%, 98.38%, 99.44%, 99.80%, 99.93%, 99.97%, 99.99%, 99.99%, 100.00%, 100.00%
+enroll 50/class, 9500 probes: rank-1 94.58% ± 0.12%, rank-5 99.95% ± 0.02%
+  CMC (k=1..10): 94.58%, 98.63%, 99.58%, 99.85%, 99.95%, 99.99%, 100.00%, 100.00%, 100.00%, 100.00%

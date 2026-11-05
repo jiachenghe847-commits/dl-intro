@@ -1,0 +1,4 @@
+ImageNet-only ResNet-18 (no fine-tuning), 224x224; 10 images per class enrolled, 10 random splits
+
+CIFAR-100: rank-1 45.40% ± 0.62%, rank-5 76.59%, rank-10 86.01%
+CIFAR-10: rank-1 69.62% ± 0.99%, rank-5 97.88%, rank-10 100.00%

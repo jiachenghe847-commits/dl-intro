@@ -1,0 +1,67 @@
+Identification on unseen identities: CIFAR-100 test set, features from best_32.pth (no training)
+100 identities, 10 images per class enrolled, 90 per class as probes; 10 random splits
+
+rank-1   17.28% ± 0.64%   (random guess 1%)
+rank-5   43.01% ± 0.46%   (random guess 5%)
+rank-10  57.59% ± 0.42%   (random guess 10%)
+rank-20  73.60% ± 0.43%   (random guess 20%)
+rank-50  92.85% ± 0.22%   (random guess 50%)
+Smallest k with rank-k >= 90%: 43
+CMC (k=1..100): 17.28%, 26.59%, 33.39%, 38.65%, 43.01%, 46.68%, 49.86%, 52.79%, 55.40%, 57.59%, 59.78%, 61.80%, 63.61%, 65.35%, 66.95%, 68.40%, 69.79%, 71.11%, 72.40%, 73.60%, 74.77%, 75.79%, 76.86%, 77.87%, 78.81%, 79.67%, 80.47%, 81.33%, 82.14%, 82.90%, 83.64%, 84.31%, 85.03%, 85.61%, 86.20%, 86.76%, 87.33%, 87.86%, 88.36%, 88.82%, 89.34%, 89.79%, 90.24%, 90.65%, 91.04%, 91.42%, 91.80%, 92.19%, 92.52%, 92.85%, 93.21%, 93.55%, 93.82%, 94.10%, 94.39%, 94.62%, 94.87%, 95.14%, 95.40%, 95.65%, 95.87%, 96.09%, 96.31%, 96.52%, 96.72%, 96.89%, 97.08%, 97.24%, 97.39%, 97.54%, 97.68%, 97.84%, 97.97%, 98.12%, 98.25%, 98.37%, 98.49%, 98.61%, 98.72%, 98.81%, 98.90%, 98.97%, 99.07%, 99.16%, 99.24%, 99.31%, 99.38%, 99.45%, 99.53%, 99.59%, 99.66%, 99.73%, 99.78%, 99.82%, 99.86%, 99.90%, 99.94%, 99.98%, 99.99%, 100.00%
+
+CIFAR-10, seen, 10 identities: rank-1 77.84%, rank-5 98.31%
+CIFAR-100, unseen, 10 random identities (100 draws): rank-1 50.67% ± 5.76% (min 38.33%, max 63.67%), rank-5 91.41%
+
+Single image vs single image, 20 images per class: 19,000 genuine, 1,980,000 impostor
+  EER 36.02% ± 0.34%, threshold 0.431
+  GAR @ FAR = 1.0%: 6.99% ± 0.30%
+  GAR @ FAR = 0.1%: 1.59% ± 0.11%
+  Check on the last seed: EER 35.48%, sklearn 35.48%
+  Score mean ± std: genuine 0.480 ± 0.119, impostor 0.394 ± 0.108
+Probe vs 10-image template: 9,000 genuine, 891,000 impostor
+  EER 27.60% ± 0.20%, threshold 0.606
+  GAR @ FAR = 1.0%: 12.16% ± 0.55%
+  GAR @ FAR = 0.1%: 2.68% ± 0.23%
+
+Per-class rank-1: median 13.78%
+Best 10:  wardrobe 61.6%, apple 58.2%, plain 57.7%, motorcycle 49.8%, pickup_truck 48.0%, plate 46.0%, sea 43.8%, keyboard 39.0%, sunflower 36.0%, oak_tree 34.7%
+Worst 10: lamp 4.6%, squirrel 4.2%, turtle 4.1%, possum 4.1%, table 4.0%, dinosaur 3.1%, boy 2.9%, seal 2.6%, otter 2.1%, mushroom 1.9%
+
+Errors landing in the same superclass: 17.88% (random would be 4/99 = 4.04%)
+Most common confusions (true -> recognised as, share of that class's probes):
+  clock -> plate: 21.2%
+  bus -> streetcar: 18.3%
+  orange -> apple: 17.7% [same superclass: fruit_and_vegetables]
+  maple_tree -> oak_tree: 17.2% [same superclass: trees]
+  bus -> pickup_truck: 17.1% [same superclass: vehicles_1]
+  shark -> dolphin: 16.8%
+  plate -> clock: 16.7%
+  sea -> plain: 16.2% [same superclass: large_natural_outdoor_scenes]
+  cattle -> camel: 15.9% [same superclass: large_omnivores_and_herbivores]
+  bowl -> plate: 15.8% [same superclass: food_containers]
+  pickup_truck -> bus: 15.4% [same superclass: vehicles_1]
+  dolphin -> whale: 15.3% [same superclass: aquatic_mammals]
+  train -> streetcar: 15.0%
+  pine_tree -> oak_tree: 14.9% [same superclass: trees]
+  maple_tree -> willow_tree: 14.7% [same superclass: trees]
+
+Classes semantically close to CIFAR-10 (rank-1 among 100, what the old fc calls them):
+  pickup_truck  near truck/car   rank-1  48.0%  (#  5 of 100)   fc says car 63%
+  bus           near truck/car   rank-1  22.7%  (# 25 of 100)   fc says truck 70%
+  streetcar     near truck/car   rank-1  29.3%  (# 14 of 100)   fc says truck 76%
+  tank          near truck       rank-1  14.4%  (# 45 of 100)   fc says truck 28%
+  tractor       near truck       rank-1  12.8%  (# 53 of 100)   fc says truck 58%
+  train         near truck       rank-1  11.2%  (# 63 of 100)   fc says truck 63%
+  rocket        near plane       rank-1  19.8%  (# 34 of 100)   fc says ship 34%
+  lion          near cat         rank-1  21.9%  (# 29 of 100)   fc says cat 34%
+  tiger         near cat         rank-1   9.1%  (# 72 of 100)   fc says cat 35%
+  leopard       near cat         rank-1  10.4%  (# 66 of 100)   fc says cat 39%
+  fox           near dog         rank-1  13.7%  (# 52 of 100)   fc says deer 32%
+  wolf          near dog         rank-1  12.0%  (# 59 of 100)   fc says cat 47%
+  cattle        near horse/deer  rank-1  14.3%  (# 46 of 100)   fc says horse 34%
+  camel         near horse/deer  rank-1  16.0%  (# 40 of 100)   fc says horse 35%
+  Mean rank-1: these 14 classes 18.26%, other 86 classes 17.12%
+
+How many CIFAR-100 classes have each CIFAR-10 class as the old fc's most common prediction:
+  plane 10, car 1, bird 7, cat 32, deer 8, dog 12, frog 8, horse 4, ship 5, truck 13
+  Correlation between fc purity and per-class rank-1: 0.41

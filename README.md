@@ -1,6 +1,6 @@
 # dl-intro
 
-My first deep learning project: an MLP on MNIST, the PyTorch tutorial CNN on CIFAR-10 as a baseline, and an ImageNet-pretrained **ResNet-18 fine-tuned on CIFAR-10**.
+My first deep learning project: an MLP on MNIST, the PyTorch tutorial CNN on CIFAR-10 as a baseline, and an ImageNet-pretrained **ResNet-18 fine-tuned on CIFAR-10**. The [biometric_metrics](biometric_metrics/) folder then evaluates the ResNet-18 features with identification and verification protocols.
 
 ## Results
 
@@ -29,6 +29,7 @@ cifar10/
     lr_experiment.py          learning-rate comparison
     evaluate_confusion.py     confusion matrix of the baseline
     conv_demo.py              convolution by hand, edge filters, learned kernels
+biometric_metrics/          identification and verification on the ResNet-18 features (see its README)
 mnist/                      MLP on MNIST (step1 explore, step2 train, step3 evaluate)
 学习记录/                    my study notes (Chinese)
 requirements.txt            exact package versions (pip freeze)

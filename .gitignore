@@ -11,3 +11,6 @@ __pycache__/
 
 # Editor settings (machine-specific paths)
 .vscode/
+
+# Extracted feature vectors (regenerate with biometric_metrics/extract_features.py)
+biometric_metrics/features/

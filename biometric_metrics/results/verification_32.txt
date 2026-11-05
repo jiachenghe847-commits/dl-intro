@@ -1,0 +1,24 @@
+Verification on CIFAR-10 test set, features from best_32.pth
+200 images per class, 199,000 genuine pairs, 1,800,000 impostor pairs
+
+Score mean ± std: genuine 0.543 ± 0.126, impostor 0.349 ± 0.107
+EER over 10 seeds: 21.07% ± 0.40%, threshold 0.434 ± 0.002
+GAR @ FAR = 1.0% over 10 seeds: 23.38% ± 0.72%
+GAR @ FAR = 0.1% over 10 seeds: 6.27% ± 0.36%
+
+Probe vs 10-image template, over 10 seeds:
+  EER 11.85% ± 0.40%, threshold 0.586 ± 0.005
+  GAR @ FAR = 1.0%: 48.02% ± 2.59%
+  GAR @ FAR = 0.1%: 18.25% ± 1.95%
+
+Seed 0: EER 20.54% at t = 0.4352; sklearn check: EER 20.54%
+
+Decision table at t = 0.4352 (seed 0)
+                accept      reject
+genuine        158,143      40,857
+impostor       369,805   1,430,195
+
+Why overall accuracy is misleading (seed 0)
+  accuracy at the EER threshold: 79.46%
+  accuracy when rejecting every pair: 90.05% (but FRR = 100%)
+  threshold just above the highest impostor score (0.9074): FAR = 0, FRR = 99.99%
