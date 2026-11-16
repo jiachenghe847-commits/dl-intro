@@ -1,6 +1,6 @@
 # dl-intro
 
-My first deep learning project: an MLP on MNIST, the PyTorch tutorial CNN on CIFAR-10 as a baseline, and an ImageNet-pretrained **ResNet-18 fine-tuned on CIFAR-10**. The [biometric_metrics](biometric_metrics/) folder then evaluates the ResNet-18 features with identification and verification protocols.
+My first deep learning project: an MLP on MNIST, the PyTorch tutorial CNN on CIFAR-10 as a baseline, and an ImageNet-pretrained **ResNet-18 fine-tuned on CIFAR-10**. The [03_biometric_metrics_on_cifar](03_biometric_metrics_on_cifar/) folder then evaluates the ResNet-18 features with identification and verification protocols.
 
 ## Results
 
@@ -15,24 +15,29 @@ ResNet-18 train and val accuracy are from the epoch whose checkpoint was kept (b
 
 ## Repository structure
 
+The folders are numbered in the order the work was done. Each one has a `学习记录/` folder with my study notes (Chinese).
+
 ```
-cifar10/
-  resnet18/                 ResNet-18 fine-tuning (main experiment)
-    resnet18_finetune.py      train, keep the best checkpoint, test once
-    evaluate_checkpoint.py    test a downloaded checkpoint without training
-    plot_curves.py            loss and accuracy curves from the per-epoch log
-    results/                  history_224.csv, history_32.csv, test_result_*.txt
-    figures/                  curves and confusion matrices
-    checkpoints/              put downloaded .pth files here (not in git)
-  baseline_tutorial/        PyTorch tutorial "Training a Classifier" (baseline)
-    cifar10_tutorial.py       tutorial code, moved to the GPU
-    lr_experiment.py          learning-rate comparison
-    evaluate_confusion.py     confusion matrix of the baseline
-    conv_demo.py              convolution by hand, edge filters, learned kernels
-biometric_metrics/          identification and verification on the ResNet-18 features (see its README)
-mnist/                      MLP on MNIST (step1 explore, step2 train, step3 evaluate)
-学习记录/                    my study notes (Chinese)
-requirements.txt            exact package versions (pip freeze)
+00_python_practice/                 Python crash course before the deep learning work
+01_mnist_mlp/                       MLP on MNIST (step1 explore, step2 train, step3 evaluate)
+02_cifar10_resnet18_finetune/       CIFAR-10: tutorial CNN baseline and ResNet-18 fine-tuning
+  resnet18/                         ResNet-18 fine-tuning (main experiment)
+    resnet18_finetune.py              train, keep the best checkpoint, test once
+    evaluate_checkpoint.py            test a downloaded checkpoint without training
+    plot_curves.py                    loss and accuracy curves from the per-epoch log
+    results/                          history_224.csv, history_32.csv, test_result_*.txt
+    figures/                          curves and confusion matrices
+    checkpoints/                      put downloaded .pth files here (not in git)
+  baseline_tutorial/                PyTorch tutorial "Training a Classifier" (baseline)
+    cifar10_tutorial.py               tutorial code, moved to the GPU
+    lr_experiment.py                  learning-rate comparison
+    evaluate_confusion.py             confusion matrix of the baseline
+    conv_demo.py                      convolution by hand, edge filters, learned kernels
+  report/                           the report PDF sent on 21 October 2026
+03_biometric_metrics_on_cifar/      identification and verification on the ResNet-18 features (see its README)
+04_palmprint_palmvein_lightcnn/     palmprint and palm-vein recognition with LightCNN (in progress)
+papers/                             papers I am reading
+requirements.txt                    exact package versions (pip freeze)
 ```
 
 ## Setup
@@ -53,11 +58,11 @@ Run all commands from the repository root. Datasets download automatically on th
 
 | Command | What it does | Time on RTX 5060 |
 | --- | --- | --- |
-| `python cifar10/resnet18/resnet18_finetune.py` | Fine-tune ResNet-18 (set `IMG_SIZE` to 224 or 32 in the file) | 17 min (224), 3 min (32) |
-| `python cifar10/resnet18/plot_curves.py` | Draw loss and accuracy curves from `results/` | seconds |
-| `python cifar10/resnet18/evaluate_checkpoint.py` | Test `checkpoints/best_224.pth` once (add `32` for `best_32.pth`) | 30 s |
-| `python cifar10/baseline_tutorial/cifar10_tutorial.py` | Train and test the tutorial CNN baseline | 2 min |
-| `python mnist/step2_train.py` | Train the MNIST MLP | 30 s |
+| `python 02_cifar10_resnet18_finetune/resnet18/resnet18_finetune.py` | Fine-tune ResNet-18 (set `IMG_SIZE` to 224 or 32 in the file) | 17 min (224), 3 min (32) |
+| `python 02_cifar10_resnet18_finetune/resnet18/plot_curves.py` | Draw loss and accuracy curves from `results/` | seconds |
+| `python 02_cifar10_resnet18_finetune/resnet18/evaluate_checkpoint.py` | Test `checkpoints/best_224.pth` once (add `32` for `best_32.pth`) | 30 s |
+| `python 02_cifar10_resnet18_finetune/baseline_tutorial/cifar10_tutorial.py` | Train and test the tutorial CNN baseline | 2 min |
+| `python 01_mnist_mlp/step2_train.py` | Train the MNIST MLP | 30 s |
 
 ## Checkpoints
 
@@ -65,12 +70,12 @@ The weights are not stored in git. Download them from the [v1.0 release](https:/
 
 | File | Model | Folder |
 | --- | --- | --- |
-| `best_224.pth` | ResNet-18, 224×224, epoch 9 (**main result**) | `cifar10/resnet18/checkpoints/` |
-| `best_32.pth` | ResNet-18, 32×32, epoch 8 | `cifar10/resnet18/checkpoints/` |
-| `cifar_net.pt` | Tutorial CNN baseline | `cifar10/baseline_tutorial/checkpoints/` |
-| `mnist_model.pth` | MNIST MLP | `mnist/checkpoints/` |
+| `best_224.pth` | ResNet-18, 224×224, epoch 9 (**main result**) | `02_cifar10_resnet18_finetune/resnet18/checkpoints/` |
+| `best_32.pth` | ResNet-18, 32×32, epoch 8 | `02_cifar10_resnet18_finetune/resnet18/checkpoints/` |
+| `cifar_net.pt` | Tutorial CNN baseline | `02_cifar10_resnet18_finetune/baseline_tutorial/checkpoints/` |
+| `mnist_model.pth` | MNIST MLP | `01_mnist_mlp/checkpoints/` |
 
-With `best_224.pth` in place, `python cifar10/resnet18/evaluate_checkpoint.py` prints the 94.56% test accuracy without retraining.
+With `best_224.pth` in place, `python 02_cifar10_resnet18_finetune/resnet18/evaluate_checkpoint.py` prints the 94.56% test accuracy without retraining.
 
 ## Note
 
