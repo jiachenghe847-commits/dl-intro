@@ -1,6 +1,6 @@
 # dl-intro
 
-My first deep learning project: an MLP on MNIST, the PyTorch tutorial CNN on CIFAR-10 as a baseline, and an ImageNet-pretrained **ResNet-18 fine-tuned on CIFAR-10**. The [03_biometric_metrics_on_cifar](03_biometric_metrics_on_cifar/) folder then evaluates the ResNet-18 features with identification and verification protocols.
+My first deep learning project: an MLP on MNIST, the PyTorch tutorial CNN on CIFAR-10 as a baseline, and an ImageNet-pretrained **ResNet-18 fine-tuned on CIFAR-10**. The [03_biometric_metrics_on_cifar](03_biometric_metrics_on_cifar/) folder then evaluates the ResNet-18 features with identification and verification protocols, and [04_palmprint_palmvein_lightcnn](04_palmprint_palmvein_lightcnn/) fine-tunes a face-pretrained LightCNN-29 for palmprint, palm-vein and cross-modal recognition (results in its README).
 
 ## Results
 
@@ -35,7 +35,7 @@ The folders are numbered in the order the work was done. Each one has a `学习�
     conv_demo.py                      convolution by hand, edge filters, learned kernels
   report/                           the report PDF sent on 21 October 2026
 03_biometric_metrics_on_cifar/      identification and verification on the ResNet-18 features (see its README)
-04_palmprint_palmvein_lightcnn/     palmprint and palm-vein recognition with LightCNN (in progress)
+04_palmprint_palmvein_lightcnn/     palmprint and palm-vein recognition with LightCNN (see its README)
 papers/                             papers I am reading
 requirements.txt                    exact package versions (pip freeze)
 ```
@@ -66,7 +66,7 @@ Run all commands from the repository root. Datasets download automatically on th
 
 ## Checkpoints
 
-The weights are not stored in git. Download them from the [v1.0 release](https://github.com/jiachenghe847-commits/dl-intro/releases/tag/v1.0) and put each file into the `checkpoints/` folder of its project.
+The weights are not stored in git. Download them from the [v1.0 release](https://github.com/jiachenghe847-commits/dl-intro/releases/tag/v1.0) and put each file into the `checkpoints/` folder of its project. The LightCNN palm models are in the [v2.0 release](https://github.com/jiachenghe847-commits/dl-intro/releases/tag/v2.0) (see [04_palmprint_palmvein_lightcnn](04_palmprint_palmvein_lightcnn/README.md)).
 
 | File | Model | Folder |
 | --- | --- | --- |
