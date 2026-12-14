@@ -1,0 +1,40 @@
+[ce_triplet_xmodal] epoch  0  loss nan (CE nan, tri nan, x nan)  val EER PP 7.08% PV 14.43%  rank-1 PP 92.33% PV 83.50%  cross EER 33.92%  0s
+[ce_triplet_xmodal] epoch  1  loss 3.2530 (CE 2.5389, tri 0.2039, x 0.5102)  val EER PP 1.67% PV 1.89%  rank-1 PP 98.67% PV 98.33%  cross EER 6.91%  107s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.78%，已保存
+[ce_triplet_xmodal] epoch  2  loss 0.3458 (CE 0.1094, tri 0.0438, x 0.1926)  val EER PP 1.46% PV 1.64%  rank-1 PP 99.00% PV 98.17%  cross EER 6.13%  60s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.55%，已保存
+[ce_triplet_xmodal] epoch  3  loss 0.1820 (CE 0.0504, tri 0.0232, x 0.1083)  val EER PP 1.29% PV 1.17%  rank-1 PP 99.83% PV 99.33%  cross EER 5.78%  58s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.23%，已保存
+[ce_triplet_xmodal] epoch  4  loss 0.1159 (CE 0.0380, tri 0.0133, x 0.0645)  val EER PP 1.35% PV 1.66%  rank-1 PP 99.67% PV 98.50%  cross EER 5.82%  59s
+[ce_triplet_xmodal] epoch  5  loss 0.0877 (CE 0.0336, tri 0.0095, x 0.0446)  val EER PP 1.42% PV 1.31%  rank-1 PP 99.50% PV 99.17%  cross EER 5.64%  58s
+[ce_triplet_xmodal] epoch  6  loss 0.0733 (CE 0.0313, tri 0.0075, x 0.0345)  val EER PP 1.28% PV 1.19%  rank-1 PP 99.67% PV 99.50%  cross EER 5.15%  58s
+[ce_triplet_xmodal] epoch  7  loss 0.0596 (CE 0.0292, tri 0.0058, x 0.0246)  val EER PP 1.13% PV 1.20%  rank-1 PP 99.67% PV 98.83%  cross EER 6.18%  58s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.16%，已保存
+[ce_triplet_xmodal] epoch  8  loss 0.0492 (CE 0.0277, tri 0.0039, x 0.0177)  val EER PP 1.12% PV 1.23%  rank-1 PP 99.83% PV 98.50%  cross EER 5.50%  58s
+[ce_triplet_xmodal] epoch  9  loss 0.0468 (CE 0.0274, tri 0.0036, x 0.0158)  val EER PP 1.10% PV 1.28%  rank-1 PP 99.33% PV 99.00%  cross EER 5.25%  58s
+[ce_triplet_xmodal] epoch 10  loss 0.0395 (CE 0.0255, tri 0.0021, x 0.0119)  val EER PP 0.97% PV 1.28%  rank-1 PP 99.67% PV 98.83%  cross EER 5.67%  58s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.13%，已保存
+[ce_triplet_xmodal] epoch 11  loss 0.0315 (CE 0.0217, tri 0.0019, x 0.0079)  val EER PP 1.01% PV 1.17%  rank-1 PP 99.67% PV 99.67%  cross EER 5.25%  58s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.09%，已保存
+[ce_triplet_xmodal] epoch 12  loss 0.0307 (CE 0.0210, tri 0.0020, x 0.0077)  val EER PP 1.03% PV 1.17%  rank-1 PP 99.83% PV 99.50%  cross EER 5.10%  58s
+[ce_triplet_xmodal] epoch 13  loss 0.0289 (CE 0.0203, tri 0.0015, x 0.0071)  val EER PP 1.09% PV 1.16%  rank-1 PP 99.83% PV 99.67%  cross EER 5.10%  58s
+[ce_triplet_xmodal] epoch 14  loss 0.0295 (CE 0.0207, tri 0.0018, x 0.0070)  val EER PP 0.98% PV 1.12%  rank-1 PP 99.83% PV 99.67%  cross EER 5.17%  58s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.05%，已保存
+[ce_triplet_xmodal] epoch 15  loss 0.0295 (CE 0.0210, tri 0.0015, x 0.0070)  val EER PP 1.00% PV 1.15%  rank-1 PP 99.83% PV 99.83%  cross EER 5.07%  58s
+[ce_triplet_xmodal] epoch 16  loss 0.0300 (CE 0.0212, tri 0.0018, x 0.0069)  val EER PP 1.00% PV 1.09%  rank-1 PP 99.83% PV 99.50%  cross EER 5.06%  58s
+[ce_triplet_xmodal]   ↑ 验证 EER 新低 1.05%，已保存
+[ce_triplet_xmodal] epoch 17  loss 0.0286 (CE 0.0208, tri 0.0016, x 0.0062)  val EER PP 1.08% PV 1.12%  rank-1 PP 99.83% PV 100.00%  cross EER 5.09%  62s
+[ce_triplet_xmodal] epoch 18  loss 0.0283 (CE 0.0210, tri 0.0015, x 0.0057)  val EER PP 1.07% PV 1.09%  rank-1 PP 99.50% PV 99.83%  cross EER 5.05%  60s
+[ce_triplet_xmodal] epoch 19  loss 0.0288 (CE 0.0213, tri 0.0015, x 0.0060)  val EER PP 1.04% PV 1.10%  rank-1 PP 99.83% PV 100.00%  cross EER 5.03%  61s
+[ce_triplet_xmodal] epoch 20  loss 0.0293 (CE 0.0218, tri 0.0012, x 0.0062)  val EER PP 1.02% PV 1.12%  rank-1 PP 99.33% PV 99.83%  cross EER 5.08%  59s
+[ce_triplet_xmodal] epoch 21  loss 0.0293 (CE 0.0216, tri 0.0015, x 0.0063)  val EER PP 1.05% PV 1.09%  rank-1 PP 99.33% PV 99.83%  cross EER 5.01%  59s
+[ce_triplet_xmodal] epoch 22  loss 0.0298 (CE 0.0220, tri 0.0016, x 0.0061)  val EER PP 1.06% PV 1.07%  rank-1 PP 99.33% PV 99.83%  cross EER 4.97%  59s
+[ce_triplet_xmodal] epoch 23  loss 0.0287 (CE 0.0213, tri 0.0015, x 0.0059)  val EER PP 1.07% PV 1.16%  rank-1 PP 99.83% PV 99.83%  cross EER 5.09%  59s
+[ce_triplet_xmodal] epoch 24  loss 0.0286 (CE 0.0212, tri 0.0014, x 0.0060)  val EER PP 1.05% PV 1.07%  rank-1 PP 99.83% PV 100.00%  cross EER 5.07%  60s
+[ce_triplet_xmodal] epoch 25  loss 0.0275 (CE 0.0213, tri 0.0012, x 0.0050)  val EER PP 1.07% PV 1.12%  rank-1 PP 99.33% PV 100.00%  cross EER 5.02%  59s
+[ce_triplet_xmodal] epoch 26  loss 0.0280 (CE 0.0213, tri 0.0013, x 0.0053)  val EER PP 1.05% PV 1.12%  rank-1 PP 99.67% PV 100.00%  cross EER 5.11%  58s
+[ce_triplet_xmodal] epoch 27  loss 0.0277 (CE 0.0212, tri 0.0012, x 0.0054)  val EER PP 1.09% PV 1.12%  rank-1 PP 99.83% PV 100.00%  cross EER 5.11%  58s
+[ce_triplet_xmodal] epoch 28  loss 0.0285 (CE 0.0214, tri 0.0012, x 0.0059)  val EER PP 1.04% PV 1.09%  rank-1 PP 99.83% PV 99.83%  cross EER 5.08%  58s
+[ce_triplet_xmodal] epoch 29  loss 0.0277 (CE 0.0212, tri 0.0010, x 0.0055)  val EER PP 1.04% PV 1.17%  rank-1 PP 99.83% PV 99.83%  cross EER 5.14%  58s
+[ce_triplet_xmodal] epoch 30  loss 0.0278 (CE 0.0213, tri 0.0012, x 0.0052)  val EER PP 1.04% PV 1.10%  rank-1 PP 99.83% PV 99.83%  cross EER 5.09%  58s
+[ce_triplet_xmodal] 完成。最好的验证平均 EER 1.05%，记录在 C:\Users\Lenovo\Desktop\vscode files\forpython\04_palmprint_palmvein_lightcnn\results\history_ce_triplet_xmodal.csv

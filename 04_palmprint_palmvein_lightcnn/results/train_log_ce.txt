@@ -1,0 +1,42 @@
+[ce] epoch  0  loss nan (CE nan, tri nan)  val EER PP 7.08% PV 14.43%  rank-1 PP 92.33% PV 83.50%  cross EER 33.92%  0s
+[ce] epoch  1  loss 2.9318 (CE 2.9318, tri 0.3170)  val EER PP 2.28% PV 2.41%  rank-1 PP 97.83% PV 98.17%  cross EER 9.75%  109s
+[ce]   ↑ 验证 EER 新低 2.34%，已保存
+[ce] epoch  2  loss 0.1472 (CE 0.1472, tri 0.0780)  val EER PP 1.55% PV 2.38%  rank-1 PP 99.67% PV 97.50%  cross EER 8.86%  66s
+[ce]   ↑ 验证 EER 新低 1.96%，已保存
+[ce] epoch  3  loss 0.0612 (CE 0.0612, tri 0.0546)  val EER PP 1.33% PV 2.11%  rank-1 PP 99.83% PV 98.33%  cross EER 8.10%  65s
+[ce]   ↑ 验证 EER 新低 1.72%，已保存
+[ce] epoch  4  loss 0.0468 (CE 0.0468, tri 0.0419)  val EER PP 1.43% PV 2.20%  rank-1 PP 99.67% PV 98.17%  cross EER 8.13%  65s
+[ce] epoch  5  loss 0.0405 (CE 0.0405, tri 0.0348)  val EER PP 1.29% PV 2.05%  rank-1 PP 99.67% PV 98.50%  cross EER 7.41%  65s
+[ce]   ↑ 验证 EER 新低 1.67%，已保存
+[ce] epoch  6  loss 0.0373 (CE 0.0373, tri 0.0289)  val EER PP 1.26% PV 2.02%  rank-1 PP 99.83% PV 98.50%  cross EER 7.67%  65s
+[ce]   ↑ 验证 EER 新低 1.64%，已保存
+[ce] epoch  7  loss 0.0346 (CE 0.0346, tri 0.0270)  val EER PP 1.23% PV 2.12%  rank-1 PP 100.00% PV 98.67%  cross EER 7.53%  65s
+[ce] epoch  8  loss 0.0335 (CE 0.0335, tri 0.0212)  val EER PP 1.15% PV 1.77%  rank-1 PP 100.00% PV 99.33%  cross EER 7.11%  65s
+[ce]   ↑ 验证 EER 新低 1.46%，已保存
+[ce] epoch  9  loss 0.0324 (CE 0.0324, tri 0.0203)  val EER PP 1.03% PV 1.95%  rank-1 PP 100.00% PV 99.17%  cross EER 7.47%  65s
+[ce] epoch 10  loss 0.0302 (CE 0.0302, tri 0.0173)  val EER PP 1.14% PV 1.87%  rank-1 PP 100.00% PV 99.00%  cross EER 7.20%  65s
+[ce] epoch 11  loss 0.0274 (CE 0.0274, tri 0.0158)  val EER PP 1.15% PV 1.90%  rank-1 PP 100.00% PV 99.00%  cross EER 7.12%  65s
+[ce] epoch 12  loss 0.0274 (CE 0.0274, tri 0.0149)  val EER PP 1.09% PV 1.82%  rank-1 PP 100.00% PV 99.00%  cross EER 7.01%  65s
+[ce]   ↑ 验证 EER 新低 1.45%，已保存
+[ce] epoch 13  loss 0.0265 (CE 0.0265, tri 0.0139)  val EER PP 1.12% PV 1.84%  rank-1 PP 100.00% PV 99.00%  cross EER 7.12%  65s
+[ce] epoch 14  loss 0.0265 (CE 0.0265, tri 0.0150)  val EER PP 1.11% PV 1.90%  rank-1 PP 100.00% PV 99.00%  cross EER 7.06%  65s
+[ce] epoch 15  loss 0.0269 (CE 0.0269, tri 0.0142)  val EER PP 1.09% PV 1.87%  rank-1 PP 100.00% PV 99.00%  cross EER 6.82%  65s
+[ce] epoch 16  loss 0.0273 (CE 0.0273, tri 0.0157)  val EER PP 1.06% PV 1.83%  rank-1 PP 100.00% PV 99.00%  cross EER 7.04%  65s
+[ce]   ↑ 验证 EER 新低 1.45%，已保存
+[ce] epoch 17  loss 0.0264 (CE 0.0264, tri 0.0143)  val EER PP 1.05% PV 1.85%  rank-1 PP 100.00% PV 99.17%  cross EER 7.03%  65s
+[ce] epoch 18  loss 0.0267 (CE 0.0267, tri 0.0125)  val EER PP 1.10% PV 1.84%  rank-1 PP 100.00% PV 99.00%  cross EER 6.76%  65s
+[ce] epoch 19  loss 0.0270 (CE 0.0270, tri 0.0137)  val EER PP 1.13% PV 1.84%  rank-1 PP 100.00% PV 99.17%  cross EER 7.03%  65s
+[ce] epoch 20  loss 0.0274 (CE 0.0274, tri 0.0135)  val EER PP 1.07% PV 1.79%  rank-1 PP 100.00% PV 99.33%  cross EER 6.98%  65s
+[ce]   ↑ 验证 EER 新低 1.43%，已保存
+[ce] epoch 21  loss 0.0267 (CE 0.0267, tri 0.0136)  val EER PP 1.02% PV 1.73%  rank-1 PP 100.00% PV 99.17%  cross EER 6.83%  65s
+[ce]   ↑ 验证 EER 新低 1.37%，已保存
+[ce] epoch 22  loss 0.0274 (CE 0.0274, tri 0.0140)  val EER PP 1.09% PV 1.83%  rank-1 PP 100.00% PV 99.17%  cross EER 6.88%  65s
+[ce] epoch 23  loss 0.0268 (CE 0.0268, tri 0.0142)  val EER PP 1.07% PV 1.87%  rank-1 PP 100.00% PV 99.17%  cross EER 7.05%  65s
+[ce] epoch 24  loss 0.0266 (CE 0.0266, tri 0.0135)  val EER PP 1.05% PV 1.82%  rank-1 PP 100.00% PV 99.17%  cross EER 6.91%  65s
+[ce] epoch 25  loss 0.0268 (CE 0.0268, tri 0.0134)  val EER PP 1.07% PV 1.80%  rank-1 PP 100.00% PV 99.33%  cross EER 6.85%  65s
+[ce] epoch 26  loss 0.0263 (CE 0.0263, tri 0.0126)  val EER PP 1.05% PV 1.81%  rank-1 PP 100.00% PV 99.17%  cross EER 6.92%  65s
+[ce] epoch 27  loss 0.0266 (CE 0.0266, tri 0.0131)  val EER PP 1.07% PV 1.86%  rank-1 PP 100.00% PV 99.17%  cross EER 6.95%  65s
+[ce] epoch 28  loss 0.0267 (CE 0.0267, tri 0.0132)  val EER PP 1.06% PV 1.81%  rank-1 PP 100.00% PV 99.17%  cross EER 6.91%  65s
+[ce] epoch 29  loss 0.0267 (CE 0.0267, tri 0.0134)  val EER PP 1.04% PV 1.86%  rank-1 PP 100.00% PV 99.17%  cross EER 6.97%  65s
+[ce] epoch 30  loss 0.0267 (CE 0.0267, tri 0.0136)  val EER PP 1.07% PV 1.78%  rank-1 PP 100.00% PV 99.17%  cross EER 6.87%  65s
+[ce] 完成。最好的验证平均 EER 1.37%，记录在 C:\Users\Lenovo\Desktop\vscode files\forpython\04_palmprint_palmvein_lightcnn\results\history_ce.csv
